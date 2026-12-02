@@ -82,7 +82,6 @@ export default [
 			"no-loss-of-precision": "off",
 			"no-misleading-character-class": "off",
 			"no-new-native-nonconstructor": "off",
-			"no-new-symbol": "off",
 			"no-obj-calls": "off",
 			// Biome: noPromiseExecutorReturn
 			"no-promise-executor-return": "off",
@@ -153,7 +152,6 @@ export default [
 			"max-nested-callbacks": "off",
 			"max-params": "off",
 			"max-statements": "off",
-			"multiline-comment-style": "off",
 			// Biome: useCapitalizedConstructors
 			"new-cap": "off",
 			"no-alert": "off",
@@ -189,7 +187,8 @@ export default [
 			"no-labels": "error",
 			"no-lone-blocks": "off",
 			"no-lonely-if": "off",
-			"no-loop-func": "error",
+			// Biome: noLoopFunc
+			"no-loop-func": "off",
 			"no-magic-numbers": "off",
 			"no-multi-assign": "off",
 			"no-multi-str": "off",
@@ -274,8 +273,6 @@ export default [
 			"vars-on-top": "off",
 			yoda: "off",
 
-			// Layout & Formatting
-			"line-comment-position": "off",
 			// Biome: useConsistentUnicodeBom
 			"unicode-bom": "off",
 
@@ -1020,7 +1017,6 @@ export default [
 			"@typescript-eslint/no-dynamic-delete": "off",
 			"no-empty-function": "off",
 			"@typescript-eslint/no-empty-function": "off",
-			"@typescript-eslint/no-empty-interface": "off",
 			"@typescript-eslint/no-empty-object-type": "off",
 			"@typescript-eslint/no-explicit-any": "off",
 			"@typescript-eslint/no-extra-non-null-assertion": "off",
@@ -1035,8 +1031,6 @@ export default [
 			// Biome: noInvalidThis
 			"@typescript-eslint/no-invalid-this": "off",
 			"@typescript-eslint/no-invalid-void-type": "off",
-			"no-loop-func": "off",
-			"@typescript-eslint/no-loop-func": "off",
 			"no-magic-numbers": "off",
 			"@typescript-eslint/no-magic-numbers": "off",
 			"@typescript-eslint/no-meaningless-void-operator": "off",
@@ -1058,7 +1052,6 @@ export default [
 			"no-shadow": "off",
 			"@typescript-eslint/no-shadow": "off",
 			"@typescript-eslint/no-this-alias": "off",
-			"@typescript-eslint/no-type-alias": "off",
 			"@typescript-eslint/no-unnecessary-boolean-literal-compare": "error",
 			"@typescript-eslint/no-unnecessary-condition": "off",
 			// Biome: noUselessParameterPropertyAssignment
@@ -1098,7 +1091,6 @@ export default [
 			// Biome: noUselessDefaultAssignment
 			"@typescript-eslint/no-useless-default-assignment": "off",
 			"@typescript-eslint/no-useless-empty-export": "off",
-			"@typescript-eslint/no-var-requires": "off",
 			"@typescript-eslint/no-wrapper-object-types": "off",
 			"@typescript-eslint/non-nullable-type-assertion-style": "off",
 			"no-throw-literal": "off",
@@ -1138,7 +1130,6 @@ export default [
 			"@typescript-eslint/switch-exhaustiveness-check": "off",
 			// Biome: noTripleSlashReference
 			"@typescript-eslint/triple-slash-reference": "off",
-			"@typescript-eslint/typedef": "off",
 			"@typescript-eslint/unbound-method": [
 				"error",
 				{
@@ -1167,7 +1158,6 @@ export default [
 			"no-dupe-keys": "off",
 			"no-func-assign": "off",
 			"no-import-assign": "off",
-			"no-new-symbol": "off",
 			"no-nonoctal-decimal-escape": "off",
 			"no-obj-calls": "off",
 			"no-octal-escape": "off",
