@@ -43,13 +43,8 @@ export default [
 		},
 		rules: {
 			// Possible problems
-			"array-callback-return": [
-				"error",
-				{
-					allowImplicit: true,
-					checkForEach: false,
-				},
-			],
+			// Biome: useIterableCallbackReturn
+			"array-callback-return": "off",
 			"constructor-super": "off",
 			"for-direction": "off",
 			"getter-return": "off",
@@ -120,7 +115,8 @@ export default [
 			"capitalized-comments": "off",
 			"class-methods-use-this": "off",
 			complexity: "off",
-			"consistent-return": "error",
+			// Biome: noMixedReturns
+			"consistent-return": "off",
 			"consistent-this": ["error", "that"],
 			curly: "off",
 			"default-case": "off",
@@ -252,7 +248,8 @@ export default [
 			"prefer-exponentiation-operator": "off",
 			"prefer-named-capture-group": "off",
 			"prefer-numeric-literals": "off",
-			"prefer-object-has-own": "error",
+			// Biome: noPrototypeBuiltins
+			"prefer-object-has-own": "off",
 			"prefer-object-spread": "off",
 			// Biome: usePromiseRejectErrors
 			"prefer-promise-reject-errors": "off",
@@ -280,7 +277,8 @@ export default [
 			"@stylistic/jsx-child-element-spacing": "error",
 			"@stylistic/jsx-curly-brace-presence": ["error", "always"],
 			"@stylistic/jsx-pascal-case": "error",
-			"@stylistic/jsx-shorthand-boolean": "error",
+			// Biome: useConsistentBooleanProps
+			"@stylistic/jsx-shorthand-boolean": "off",
 			"@stylistic/max-statements-per-line": "off",
 			"@stylistic/multiline-comment-style": ["error", "separate-lines"],
 			"@stylistic/no-floating-decimal": "off",
@@ -462,7 +460,8 @@ export default [
 			"unicorn/consistent-date-clone": "off",
 			"unicorn/consistent-destructuring": "error",
 			"unicorn/consistent-empty-array-spread": "error",
-			"unicorn/consistent-existence-index-check": "error",
+			// Biome: useConsistentExistenceIndexCheck
+			"unicorn/consistent-existence-index-check": "off",
 			"unicorn/consistent-export-decorator-position": "error",
 			"unicorn/consistent-function-scoping": [
 				"error",
@@ -478,7 +477,8 @@ export default [
 			// Biome: useConsistentTupleLabels
 			"unicorn/consistent-tuple-labels": "off",
 			"unicorn/custom-error-definition": "off",
-			"unicorn/default-export-style": "error",
+			// Biome: useConsistentDefaultExportStyle
+			"unicorn/default-export-style": "off",
 			"unicorn/dom-node-dataset": "error",
 			"unicorn/empty-brace-spaces": "off",
 			"unicorn/error-message": "off",
@@ -491,7 +491,8 @@ export default [
 			"unicorn/import-style": "error",
 			// Not applicable: this config does not lint CSS or JSON files
 			"unicorn/indent": "off",
-			"unicorn/isolated-functions": "error",
+			// Biome: noOuterScopeInIsolatedFunctions
+			"unicorn/isolated-functions": "off",
 			"unicorn/iteration-fallback-style": "off",
 			// Not applicable: this config does not lint JSON files
 			"unicorn/key-name-casing": "off",
@@ -529,11 +530,13 @@ export default [
 			"unicorn/no-blob-to-file": "error",
 			// Biome: noBooleanSortComparator
 			"unicorn/no-boolean-sort-comparator": "off",
-			"unicorn/no-break-in-nested-loop": "error",
+			// Biome: noBreakInNestedLoop
+			"unicorn/no-break-in-nested-loop": "off",
 			// Biome: noCanvasToImage
 			"unicorn/no-canvas-to-image": "off",
 			"unicorn/no-chained-comparison": "error",
-			"unicorn/no-collection-bracket-access": "error",
+			// Biome: noCollectionBracketAccess
+			"unicorn/no-collection-bracket-access": "off",
 			"unicorn/no-computed-property-existence-check": "error",
 			"unicorn/no-conflicting-constraints": "error",
 			// Biome: noConfusingArraySplice
@@ -547,7 +550,8 @@ export default [
 			"unicorn/no-document-cookie": "off",
 			// Biome: noDoubleComparison
 			"unicorn/no-double-comparison": "off",
-			"unicorn/no-duplicate-if-branches": "error",
+			// Biome: noDuplicateIfBranches
+			"unicorn/no-duplicate-if-branches": "off",
 			"unicorn/no-duplicate-logical-operands": "error",
 			// Biome: noEagerArrayMethodsInLoops
 			"unicorn/no-duplicate-loops": "off",
@@ -607,7 +611,8 @@ export default [
 			"unicorn/no-named-default": "error",
 			// Biome: noNegatedArrayPredicate
 			"unicorn/no-negated-array-predicate": "off",
-			"unicorn/no-negated-comparison": "error",
+			// Biome: noNegatedComparison
+			"unicorn/no-negated-comparison": "off",
 			"unicorn/no-negated-condition": "off",
 			"unicorn/no-negation-in-equality-check": "off",
 			"unicorn/no-nested-ternary": "off",
@@ -754,6 +759,7 @@ export default [
 			"unicorn/prefer-dom-node-replace-children": "error",
 			"unicorn/prefer-dom-node-text-content": "off",
 			"unicorn/prefer-early-return": "error",
+			// Biome: useElseIf
 			"unicorn/prefer-else-if": "off",
 			"unicorn/prefer-error-is-error": "error",
 			"unicorn/prefer-escaped-irregular-whitespace": "error",
@@ -796,7 +802,8 @@ export default [
 			"unicorn/prefer-modern-math-apis": "off",
 			"unicorn/prefer-module": "off",
 			"unicorn/prefer-native-coercion-functions": "error",
-			"unicorn/prefer-negative-index": "error",
+			// Biome: useNegativeIndex
+			"unicorn/prefer-negative-index": "off",
 			"unicorn/prefer-node-protocol": "off",
 			"unicorn/prefer-number-coercion": "error",
 			"unicorn/prefer-number-is-safe-integer": "error",
@@ -825,7 +832,8 @@ export default [
 			"unicorn/prefer-response-static-json": "error",
 			"unicorn/prefer-scoped-selector": "error",
 			"unicorn/prefer-set-has": "error",
-			"unicorn/prefer-set-methods": "error",
+			// Biome: useSetMethods
+			"unicorn/prefer-set-methods": "off",
 			// Biome: useSetSize
 			"unicorn/prefer-set-size": "off",
 			"unicorn/prefer-short-arrow-method": "off",
@@ -894,11 +902,13 @@ export default [
 			"unicorn/try-complexity": "off",
 
 			// eslint-plugin-import
+			// Biome: noDuplicateExports
 			"importPlugin/export": "off",
 			"importPlugin/no-deprecated": "off",
 			"importPlugin/no-empty-named-blocks": "error",
 			"importPlugin/no-extraneous-dependencies": "off",
-			"importPlugin/no-mutable-exports": "error",
+			// Biome: noMutableExports
+			"importPlugin/no-mutable-exports": "off",
 			"importPlugin/no-named-as-default": "error",
 			"importPlugin/no-named-as-default-member": "off",
 			"importPlugin/no-unused-modules": "off",
@@ -920,6 +930,7 @@ export default [
 			"importPlugin/no-restricted-paths": "off",
 			// Biome: noSelfImport
 			"importPlugin/no-self-import": "off",
+			"importPlugin/no-self-package-import": "error",
 			"importPlugin/no-unresolved": "off",
 			"importPlugin/no-useless-path-segments": [
 				"error",
@@ -932,7 +943,8 @@ export default [
 			"importPlugin/dynamic-import-chunkname": "off",
 			"importPlugin/exports-last": "off",
 			"importPlugin/extensions": "off",
-			"importPlugin/first": "error",
+			// Biome: useImportsFirst
+			"importPlugin/first": "off",
 			"importPlugin/group-exports": "error",
 			"importPlugin/max-dependencies": "off",
 			"importPlugin/newline-after-import": "off",
@@ -1010,7 +1022,8 @@ export default [
 			"@typescript-eslint/no-deprecated": "off",
 			"no-dupe-class-members": "off",
 			"@typescript-eslint/no-dupe-class-members": "off",
-			"@typescript-eslint/no-duplicate-enum-values": "error",
+			// Biome: noDuplicateEnumValues
+			"@typescript-eslint/no-duplicate-enum-values": "off",
 			// Biome: noDuplicateTypeConstituents
 			"@typescript-eslint/no-duplicate-type-constituents": "off",
 			// Biome: noDynamicDelete
@@ -1020,7 +1033,8 @@ export default [
 			"@typescript-eslint/no-empty-object-type": "off",
 			"@typescript-eslint/no-explicit-any": "off",
 			"@typescript-eslint/no-extra-non-null-assertion": "off",
-			"@typescript-eslint/no-extraneous-class": "error",
+			// Biome: noStaticOnlyClass
+			"@typescript-eslint/no-extraneous-class": "off",
 			"@typescript-eslint/no-floating-promises": "off",
 			"@typescript-eslint/no-for-in-array": "off",
 			"@typescript-eslint/no-generated-empty-object-type": "error",
@@ -1116,7 +1130,8 @@ export default [
 			"@typescript-eslint/prefer-reduce-type-parameter": "off",
 			"@typescript-eslint/prefer-regexp-exec": "off",
 			"@typescript-eslint/prefer-return-this-type": "error",
-			"@typescript-eslint/prefer-string-starts-ends-with": "error",
+			// Biome: useStringStartsEndsWith
+			"@typescript-eslint/prefer-string-starts-ends-with": "off",
 			"@typescript-eslint/promise-function-async": "error",
 			"@typescript-eslint/related-getter-setter-pairs": "error",
 			"@typescript-eslint/require-array-sort-compare": "off",
@@ -1214,7 +1229,8 @@ export default [
 			"jest/no-restricted-jest-methods": "off",
 			"jest/no-restricted-matchers": "off",
 			"jest/no-standalone-expect": "off",
-			"jest/no-test-prefixes": "error",
+			// Biome: noFocusedTests, noSkippedTests
+			"jest/no-test-prefixes": "off",
 			// Biome: noReturnInTest
 			"jest/no-test-return-statement": "off",
 			"jest/no-unnecessary-assertion": "error",
