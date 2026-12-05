@@ -115,8 +115,7 @@ export default [
 			"capitalized-comments": "off",
 			"class-methods-use-this": "off",
 			complexity: "off",
-			// Biome: noMixedReturns
-			"consistent-return": "off",
+			"consistent-return": "error",
 			"consistent-this": ["error", "that"],
 			curly: "off",
 			"default-case": "off",

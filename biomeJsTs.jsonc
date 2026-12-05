@@ -222,7 +222,8 @@
 				"noMissingThrow": "error",
 				"noMisusedPromises": "error",
 				"noMisusedSpread": "error",
-				"noMixedReturns": "error",
+				// Flags functions consisting only of an exhaustive switch statement (all cases return)
+				"noMixedReturns": "off",
 				"noMutableExports": "error",
 				"noNegatedArrayPredicate": "error",
 				"noNegatedComparison": "error",
