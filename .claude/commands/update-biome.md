@@ -5,12 +5,12 @@ You are helping migrate `@biomejs/biome` to a new version in this project. Unlik
 ## Key facts about this project
 
 - Biome config is split across several files (all `root: false`, all extended from `biome.jsonc`):
-  - `biomeJsTs.json` — general JS/TS/JSX rules (a11y, complexity, correctness, nursery, security, style, suspicious)
-  - `biomeComplexity.json` — opinionated complexity rules with options, overridden off in test files
-  - `biomeCss.json` — CSS-only rules
-  - `biomeJson.json` — JSON-only rules
-  - `biomePlaywright.json` — Playwright-specific rules (all currently under `nursery`, named `noPlaywright*`/`usePlaywright*`)
-  - `biomeReactNative.json` — React Native-specific rules (all currently under `nursery`, named `noReactNative*`/`useReactNative*`)
+  - `biomeJsTs.jsonc` — general JS/TS/JSX rules (a11y, complexity, correctness, nursery, security, style, suspicious)
+  - `biomeComplexity.jsonc` — opinionated complexity rules with options, overridden off in test files
+  - `biomeCss.jsonc` — CSS-only rules
+  - `biomeJson.jsonc` — JSON-only rules
+  - `biomePlaywright.jsonc` — Playwright-specific rules (all currently under `nursery`, named `noPlaywright*`/`usePlaywright*`)
+  - `biomeReactNative.jsonc` — React Native-specific rules (all currently under `nursery`, named `noReactNative*`/`useReactNative*`)
 - Within each file, rules are grouped by Biome category (`a11y`, `complexity`, `correctness`, `nursery`, `performance`, `security`, `style`, `suspicious`) and sorted alphabetically within each group.
 - Biome schema for rule names/groups/options: `node_modules/@biomejs/biome/configuration_schema.json`
 - ESLint config: `nodeWithBiome.js` (flat config, multiple plugins: eslint core, `@stylistic`, `@typescript-eslint`, `eslint-plugin-import-x`, `eslint-plugin-unicorn`, `eslint-plugin-jest`, `eslint-plugin-testing-library`, `@eslint-react/eslint-plugin`). Rules already superseded by Biome are set to `"off"` with a `// Biome: <ruleName>` comment above them. Existing comments are the live source of truth for what's already handled — `grep -n "// Biome:" nodeWithBiome.js` before assuming anything is unhandled.
@@ -37,7 +37,7 @@ You are helping migrate `@biomejs/biome` to a new version in this project. Unlik
    - **Promoted from `nursery` to a stable group**: move the entry from the file's `nursery` block to the new group's block (create the group block if it doesn't exist yet), preserving severity/options, alphabetically positioned in the new group. No comment change needed in `nodeWithBiome.js` since the rule name is unchanged.
 
 4. For all new rules, figure out where they belong:
-   - **Target file**: rules named `noPlaywright*`/`usePlaywright*` → `biomePlaywright.json`; `noReactNative*`/`useReactNative*` → `biomeReactNative.json`. Otherwise, check the rule's documented language scope on the Biome docs/schema — CSS-only → `biomeCss.json`, JSON-only → `biomeJson.json`, otherwise → `biomeJsTs.json`. If the scope is unclear, present your best guess for confirmation rather than inserting blind.
+   - **Target file**: rules named `noPlaywright*`/`usePlaywright*` → `biomePlaywright.jsonc`; `noReactNative*`/`useReactNative*` → `biomeReactNative.jsonc`. Otherwise, check the rule's documented language scope on the Biome docs/schema — CSS-only → `biomeCss.jsonc`, JSON-only → `biomeJson.jsonc`, otherwise → `biomeJsTs.jsonc`. If the scope is unclear, present your best guess for confirmation rather than inserting blind.
    - **Severity**:
      - If the rule lands in `nursery` → always ask the user for the severity (`"warn"` / `"error"` / `"off"`) per rule; don't assume a default, since nursery rules are experimental and this project has been picking case-by-case (`warn` for e.g. `noExcessiveNestedCallbacks`, but not universally).
      - If the rule lands in a stable group → default to `"error"` (matches the overwhelming majority of already-enabled stable-group rules in this repo), unless it's opinionated/needs tuning (like `noExcessiveLinesPerFunction`, `useMaxParams`) — those go in the confirmation batch with a proposed option value instead of assuming one.
