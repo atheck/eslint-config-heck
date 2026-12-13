@@ -11,7 +11,8 @@
 				"usePackageJsonEngines": "warn",
 				"usePackageJsonValidCpu": "error",
 				"usePackageJsonValidEngines": "error",
-				"usePackageJsonValidLicense": "error"
+				"usePackageJsonValidLicense": "error",
+				"usePackageJsonValidOs": "error"
 			},
 			"style": {
 				"noTopLevelLiterals": "warn"

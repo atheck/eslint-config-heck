@@ -503,6 +503,8 @@ export default [
 			"unicorn/no-accessor-recursion": "error",
 			// Biome: noAccidentalBitwiseOperators
 			"unicorn/no-accidental-bitwise-operator": "off",
+			// Already covered by @stylistic/multiline-comment-style and unicorn/single-line-block-comment-style
+			"unicorn/no-adjacent-block-comments": "off",
 			"unicorn/no-anonymous-default-export": "error",
 			"unicorn/no-array-callback-reference": "off",
 			"unicorn/no-array-concat-in-loop": "error",
@@ -533,6 +535,7 @@ export default [
 			"unicorn/no-break-in-nested-loop": "off",
 			// Biome: noCanvasToImage
 			"unicorn/no-canvas-to-image": "off",
+			"unicorn/no-caught-error-message-rewrite": "error",
 			"unicorn/no-chained-comparison": "error",
 			// Biome: noCollectionBracketAccess
 			"unicorn/no-collection-bracket-access": "off",
@@ -602,8 +605,10 @@ export default [
 			"unicorn/no-loss-of-precision": "off",
 			// Biome: noMagicArrayFlatDepth
 			"unicorn/no-magic-array-flat-depth": "off",
+			"unicorn/no-magic-escape-sequences": "error",
 			"unicorn/no-manually-wrapped-comments": "error",
-			"unicorn/no-mismatched-map-key": "error",
+			// Biome: noMismatchedMapKey
+			"unicorn/no-mismatched-map-key": "off",
 			"unicorn/no-misrefactored-assignment": "error",
 			"unicorn/no-missing-local-resource": "off",
 			"unicorn/no-multiple-promise-resolver-calls": "error",
@@ -644,6 +649,8 @@ export default [
 			"unicorn/no-top-level-assignment-in-function": "error",
 			"unicorn/no-top-level-side-effects": "error",
 			"unicorn/no-transition-all": "off",
+			// Too opinionated
+			"unicorn/no-two-element-array-literal-loop": "off",
 			"unicorn/no-typeof-undefined": "error",
 			"unicorn/no-uncalled-method": "error",
 			"unicorn/no-undeclared-class-members": "error",
@@ -790,6 +797,7 @@ export default [
 			"unicorn/prefer-location-assign": "error",
 			"unicorn/prefer-logical-operator-over-ternary": "error",
 			"unicorn/prefer-map-from-entries": "error",
+			"unicorn/prefer-map-get": "error",
 			// Biome: useMathAbs
 			"unicorn/prefer-math-abs": "off",
 			"unicorn/prefer-math-constants": "error",
@@ -800,6 +808,7 @@ export default [
 			"unicorn/prefer-modern-dom-apis": "error",
 			"unicorn/prefer-modern-math-apis": "off",
 			"unicorn/prefer-module": "off",
+			"unicorn/prefer-named-character-references": "error",
 			"unicorn/prefer-native-coercion-functions": "error",
 			// Biome: useNegativeIndex
 			"unicorn/prefer-negative-index": "off",
@@ -830,7 +839,8 @@ export default [
 			"unicorn/prefer-regexp-test": "off",
 			"unicorn/prefer-response-static-json": "error",
 			"unicorn/prefer-scoped-selector": "error",
-			"unicorn/prefer-set-has": "error",
+			// Biome: useSetHas
+			"unicorn/prefer-set-has": "off",
 			// Biome: useSetMethods
 			"unicorn/prefer-set-methods": "off",
 			// Biome: useSetSize
@@ -847,6 +857,7 @@ export default [
 			"unicorn/prefer-smaller-scope": "error",
 			"unicorn/prefer-split-limit": "error",
 			"unicorn/prefer-spread": "error",
+			"unicorn/prefer-string-coercion": "error",
 			"unicorn/prefer-string-match-all": "error",
 			"unicorn/prefer-string-pad-start-end": "error",
 			"unicorn/prefer-string-raw": "error",
@@ -983,7 +994,8 @@ export default [
 			"@typescript-eslint/class-literal-property-style": "error",
 			"class-methods-use-this": "off",
 			"@typescript-eslint/class-methods-use-this": "off",
-			"@typescript-eslint/consistent-generic-constructors": "error",
+			// Biome: useConsistentGenericConstructors
+			"@typescript-eslint/consistent-generic-constructors": "off",
 			// Biome: useConsistentIndexedObjectStyle
 			"@typescript-eslint/consistent-indexed-object-style": "off",
 			"@typescript-eslint/consistent-type-assertions": "error",
@@ -1086,7 +1098,8 @@ export default [
 			"@typescript-eslint/no-unsafe-enum-assignment": "error",
 			"@typescript-eslint/no-unsafe-enum-comparison": "error",
 			"@typescript-eslint/no-unsafe-function-type": "off",
-			"@typescript-eslint/no-unsafe-member-access": "error",
+			// Biome: noUnsafeMemberAccess
+			"@typescript-eslint/no-unsafe-member-access": "off",
 			"@typescript-eslint/no-unsafe-return": "off",
 			"@typescript-eslint/no-unsafe-type-assertion": "off",
 			// Biome: noUnsafeUnaryMinus

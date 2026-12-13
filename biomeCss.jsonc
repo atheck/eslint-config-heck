@@ -32,6 +32,7 @@
 				"noScssNullComparison": "error",
 				"noSelfNestedLayer": "error",
 				"noUndeclaredCustomProperties": "error",
+				"noUnknownAtRuleDescriptor": "error",
 				"noZeroLengthUnit": "error",
 				"useConsistentFontWeightNotation": "error",
 				"useConsistentLightnessNotation": "error",
